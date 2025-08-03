@@ -27,6 +27,6 @@ BlockBird does not integrate with any third-party analytics, ad networks, or clo
 
 You can remove stored addresses or uninstall the extension at any time. Since no data is sent to us, no additional steps are needed to delete your information.
 
-Contact
+### Contact
 
 For questions or support, reach out via[ Telegram](https://t.me/synthwavelabs).
