@@ -29,4 +29,4 @@ You can remove stored addresses or uninstall the extension at any time. Since no
 
 ### Contact
 
-For questions or support, reach out via[ Telegram](https://t.me/synthwavelabs).
+For questions or support, reach out via [Telegram](https://t.me/synthwavelabs).
